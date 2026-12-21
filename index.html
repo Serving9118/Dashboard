@@ -85,7 +85,7 @@
   <details class="notes">
     <summary>Cosa tenere a mente</summary>
     <ul>
-      <li>Gennaio e febbraio 2027 (fino a metà mese): per ora non risulta nessuno sciopero che tocchi i nidi.</li>
+      <li>Gennaio e febbraio 2027 (fino al 21 febbraio): per ora non risulta nessuno sciopero che tocchi i nidi.</li>
       <li>Alcuni piccoli sindacati (es. CSLE) proclamano scioperi solo per nidi e scuole dell'infanzia comunali con poche settimane di preavviso; le assemblee in orario di servizio hanno preavvisi ancora più brevi. Controllate la bacheca del nido e il Cruscotto degli scioperi della Funzione Pubblica.</li>
       <li>Il 16 novembre conta solo se il nido è gestito da una cooperativa: chiedetelo alla responsabile.</li>
     </ul>
@@ -96,17 +96,18 @@
 
 <script>
 // ===== DATI: questa sezione viene aggiornata automaticamente =====
-const AGGIORNATO = "2026-12-17";
+const AGGIORNATO = "2026-12-21";
 const EVENTI = [
   {"id":"italo-1216","data":"2026-12-16","evento":"Sciopero Italo (23 ore dalle 3 del 16 alle 2 del 17; altra astensione 9:01-16:59)","promotori":"Uiltrasporti; Filt-Cgil, Fit-Cisl, Ugl Ferrovieri","coinvolge":"Treni Italo","rischio_nido":"Basso","nota":"Il nido non è coinvolto; possibili cancellazioni di treni Italo da e per Milano: controllate il vostro treno","fonte":"skuola.net / avvisoscioperi.it / businessonline.it"},
   {"id":"scuola-1218","data":"2026-12-18","evento":"Sciopero scuola statale","promotori":"La Voce dei Giusti","coinvolge":"Personale docente, educativo e ATA delle scuole statali","rischio_nido":"Nessuno","nota":"Non riguarda i nidi comunali","fonte":"orizzonteinsegnanti.it"},
   {"id":"treni-0110","data":"2027-01-10","evento":"Sciopero nazionale personale manutenzione RFI (24 ore, domenica)","promotori":"Assemblea nazionale lavoratori manutenzione RFI; Cobas Lavoro Privato - Coordinamento ferrovieri","coinvolge":"Treni su rete RFI in tutta Italia","rischio_nido":"Basso","nota":"Il nido non è coinvolto; possibili cancellazioni o ritardi di treni anche da e per Milano. Garantiti i treni regionali 7-10 e 18-21 (festivo) e quelli nelle liste dei servizi minimi","fonte":"scioperiitalia.it / scioperooggi.it (dati MIT) / avvisoscioperi.it"},
   {"id":"enav-0115","data":"2027-01-15","evento":"Sciopero nazionale controllori di volo Enav e tecnici Techno Sky (24 ore), più sciopero locale Enav a Linate","promotori":"Uiltrasporti (UILT-UIL)","coinvolge":"Voli in tutta Italia, compresi Linate, Malpensa e Bergamo","rischio_nido":"Basso","nota":"Il nido non è coinvolto; possibili ritardi e cancellazioni di voli, in particolare a Linate (24 ore). Voli garantiti di norma 7-10 e 18-21","fonte":"scioperiitalia.it (dati MIT) / avvisoscioperi.it"},
   {"id":"treni-0119","data":"2027-01-19","evento":"Sciopero ferroviario dei sindacati di base (dalle 21 del 19 alle 20:59 del 20 gennaio)","promotori":"Cub Trasporti, Sgb Ferrovie","coinvolge":"Treni in tutta Italia (più alcune aziende di trasporto locale fuori dalla Lombardia)","rischio_nido":"Basso","nota":"Il nido non è coinvolto; possibili cancellazioni di treni da e per Milano la sera del 19 e il 20 (garantite le fasce 6-9 e 18-21). Atm non risulta tra le aziende coinvolte","fonte":"scioperiitalia.it / scioperooggi.it (dati MIT) / avvisoscioperi.it"},
-  {"id":"treni-0201","data":"2027-02-01","evento":"Sciopero ferroviario Usb (9-17)","promotori":"Usb Lavoro Privato","coinvolge":"Treni in tutta Italia","rischio_nido":"Basso","nota":"Il nido non è coinvolto; possibili cancellazioni di treni da e per Milano tra le 9 e le 17","fonte":"scioperiitalia.it / scioperooggi.it (dati MIT)"},
-  {"id":"aerei-0203","data":"2027-02-03","evento":"Sciopero nazionale trasporto aereo Usb (10-14)","promotori":"Usb Lavoro Privato","coinvolge":"Voli e aeroporti in tutta Italia","rischio_nido":"Basso","nota":"Il nido non è coinvolto; possibili cancellazioni di voli a Linate, Malpensa e Bergamo tra le 10 e le 14. Una fonte (fermitutti.com) lo indica come revocato: verificate più avanti","fonte":"scioperiitalia.it / scioperooggi.it (dati MIT)"}
+  {"id":"treni-0201","data":"2027-02-01","evento":"Sciopero ferroviario Usb (9-17), prima giornata dello sciopero plurisettoriale Usb dei trasporti (1-3 febbraio)","promotori":"Usb Lavoro Privato","coinvolge":"Treni in tutta Italia","rischio_nido":"Basso","nota":"Il nido non è coinvolto; possibili cancellazioni di treni da e per Milano tra le 9 e le 17","fonte":"scioperiitalia.it (dati MIT) / avvisoscioperi.it"},
+  {"id":"tpl-0202","data":"2027-02-02","evento":"Sciopero nazionale trasporto pubblico locale Usb (4 ore, con modalità decise città per città)","promotori":"Usb Lavoro Privato","coinvolge":"Bus, tram e metro in tutta Italia (possibile anche Atm), più traghetti","rischio_nido":"Basso","nota":"Il nido non è coinvolto; possibili stop di metro, bus e tram Atm per 4 ore: gli orari a Milano non sono ancora pubblicati, controllate gli avvisi Atm a ridosso della data","fonte":"scioperiitalia.it (dati MIT) / avvisoscioperi.it"},
+  {"id":"aerei-0203","data":"2027-02-03","evento":"Sciopero nazionale trasporto aereo Usb (10-14)","promotori":"Usb Lavoro Privato","coinvolge":"Voli e aeroporti in tutta Italia","rischio_nido":"Basso","nota":"Il nido non è coinvolto; possibili cancellazioni di voli a Linate, Malpensa e Bergamo tra le 10 e le 14. Terza giornata dello sciopero plurisettoriale Usb; al 20 dicembre risulta ancora in programma (una fonte in passato lo dava come revocato): verificate più avanti","fonte":"scioperiitalia.it (dati MIT) / avvisoscioperi.it"}
 ];
-const PERIODO = ["2026-12-17", "2027-02-17"];
+const PERIODO = ["2026-12-21", "2027-02-21"];
 // ===== FINE DATI =====
 
 const LIVELLI = ["Alto", "Medio", "Basso", "Nessuno"];
